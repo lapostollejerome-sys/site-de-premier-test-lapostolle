@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartProspector 360 — La Prospection Augmentée</title>
+    <style>
+        :root {
+            --sp-dark: #0D1B3E;
+            --sp-violet: #5B2FC2;
+            --sp-cyan: #3EC6F0;
+            --sp-white: #F0F4FF;
+            --sp-bg: #050B1A; /* Fond plus sombre pour le mode tech */
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--sp-bg);
+            color: var(--sp-white);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Header & Nav */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background: rgba(13, 27, 62, 0.8);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-weight: bold; font-size: 1.5rem; color: var(--sp-cyan); }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-size: 0.9rem; }
+        .btn-cta { background: linear-gradient(135deg, var(--sp-violet), var(--sp-cyan)); padding: 10px 20px; border-radius: 5px; color: white; font-weight: bold; border: none; cursor: pointer; }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 10%;
+            background: radial-gradient(circle at center, #1a3a7c 0%, #050b1a 70%);
+        }
+
+        .hero h1 { font-size: 3.5rem; margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; color: #8A9CC8; max-width: 700px; margin-bottom: 30px; }
+
+        /* Features Section */
+        .features { padding: 80px 10%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .feature-card { background: #0D1B3E; padding: 30px; border-radius: 15px; border: 1px solid #1A3A7C; }
+        .feature-card h3 { color: var(--sp-cyan); margin-bottom: 15px; }
+
+        /* Pricing Preview */
+        .pricing { padding: 80px 10%; background: #F2F4FA; color: var(--sp-dark); text-align: center; }
+        .pricing-grid { display: flex; justify-content: center; gap: 20px; margin-top: 40px; }
+        .price-card { background: white; padding: 40px; border-radius: 15px; width: 300px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .price-card.featured { border: 2px solid var(--sp-violet); transform: scale(1.05); }
+
+        .footer { padding: 40px; text-align: center; font-size: 0.8rem; color: #8A9CC8; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">SmartProspector 360</div>
+    <nav>
+        <a href="#solution">Solution</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="inscription.html" class="btn-cta">S'inscrire</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>La prospection ultra-personnalisée, l'humain en plus.</h1>
+    <p>Générez des messages authentiques basés sur de vrais signaux d'affaires. Fini le spam, place à la pertinence.</p>
+    <button class="btn-cta" onclick="location.href='inscription.html'">Démarrer l'essai gratuit</button>
+</section>
+
+<section class="features" id="solution">
+    <div class="feature-card">
+        <h3>Signaux d'affaires</h3>
+        <p>Nous monitorons les levées de fonds et les recrutements pour contacter vos prospects au meilleur moment.</p>
+    </div>
+    <div class="feature-card">
+        <h3>Zéro "Bla-bla" IA</h3>
+        <p>Nos algorithmes excluent les formules toutes faites pour des messages de 3 à 5 phrases maximum.</p>
+    </div>
+    <div class="feature-card">
+        <h3>Confidentialité</h3>
+        <p>Vos données de prospection ne sont jamais réutilisées pour entraîner des modèles tiers.</p>
+    </div>
+</section>
+
+<section class="pricing" id="tarifs">
+    <h2>Nos Offres</h2>
+    <p>Choisissez la puissance de frappe adaptée à votre territoire.</p>
+    <div class="pricing-grid">
+        <div class="price-card">
+            <h3>Local</h3>
+            <p>1 zone géographique</p>
+            <p><strong>50 leads / mois</strong></p>
+            <hr>
+            <p>Sur devis</p>
+        </div>
+        <div class="price-card featured">
+            <h3>Régional</h3>
+            <p>Multi-zones</p>
+            <p><strong>200 leads / mois</strong></p>
+            <hr>
+            <p>Sur devis</p>
+        </div>
+        <div class="price-card">
+            <h3>National</h3>
+            <p>France entière</p>
+            <p><strong>Illimité</strong></p>
+            <hr>
+            <p>Sur devis</p>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    &copy; 2024 SmartProspector 360 - Tous droits réservés.
+</footer>
+
+</body>
+</html>
